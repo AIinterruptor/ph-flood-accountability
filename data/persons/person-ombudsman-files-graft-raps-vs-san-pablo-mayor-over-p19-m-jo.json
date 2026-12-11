@@ -1,0 +1,27 @@
+{
+  "id": "person-ombudsman-files-graft-raps-vs-san-pablo-mayor-over-p19-m-jo",
+  "name": "Ombudsman files graft raps vs San Pablo mayor over P19-M JO deals",
+  "position": "",
+  "agency": "Unknown",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://newsinfo.inquirer.net/2356079/ombudsman-files-graft-raps-vs-san-pablo-mayor-over-p19-m-deals",
+      "date": "2026-12-11"
+    }
+  ],
+  "last_updated": "2026-12-11"
+}

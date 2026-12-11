@@ -1,0 +1,27 @@
+{
+  "id": "person-dpwh-up-sign-flood-control-deal",
+  "name": "DPWH, UP sign flood control deal",
+  "position": "",
+  "agency": "DPWH",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://www.philstar.com/headlines/2026/12/11/2576078/dpwh-sign-flood-control-deal",
+      "date": "2026-12-11"
+    }
+  ],
+  "last_updated": "2026-12-11"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "person-will-p975-b-in-deleted-dpwh-projects-return-watchdog-warns",
+  "name": "Will P97.5-B in deleted DPWH projects return? Watchdog warns of bicam fight",
+  "position": "",
+  "agency": "DPWH",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://www.philstar.com/headlines/2026/12/11/2576130/will-p975-b-deleted-dpwh-projects-return-watchdog-warns-bicam-fight",
+      "date": "2026-12-11"
+    }
+  ],
+  "last_updated": "2026-12-11"
+}

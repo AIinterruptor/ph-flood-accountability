@@ -1,0 +1,27 @@
+{
+  "id": "person-emb-7-inspects-barili-farm-over-alleged-wastewater-issues",
+  "name": "EMB-7 inspects Barili farm over alleged wastewater issues",
+  "position": "",
+  "agency": "Unknown",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://newsinfo.inquirer.net/2355873/emb-7-inspects-barili-farm-over-alleged-wastewater-issues",
+      "date": "2026-12-11"
+    }
+  ],
+  "last_updated": "2026-12-11"
+}
