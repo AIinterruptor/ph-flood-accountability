@@ -1,0 +1,27 @@
+{
+  "id": "person-up-to-ombudsman-to-pursue-cases-against-duterte",
+  "name": "Up to ombudsman to pursue cases against Duterte",
+  "position": "",
+  "agency": "Unknown",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://www.philstar.com/headlines/2026/12/20/2578010/ombudsman-pursue-cases-against-duterte",
+      "date": "2026-12-19"
+    }
+  ],
+  "last_updated": "2026-12-19"
+}

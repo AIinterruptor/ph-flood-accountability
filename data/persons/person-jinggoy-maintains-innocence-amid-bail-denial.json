@@ -1,0 +1,27 @@
+{
+  "id": "person-jinggoy-maintains-innocence-amid-bail-denial",
+  "name": "Jinggoy maintains innocence amid bail denial",
+  "position": "",
+  "agency": "Unknown",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://www.philstar.com/headlines/2026/12/20/2577998/jinggoy-maintains-innocence-amid-bail-denial",
+      "date": "2026-12-19"
+    }
+  ],
+  "last_updated": "2026-12-19"
+}
