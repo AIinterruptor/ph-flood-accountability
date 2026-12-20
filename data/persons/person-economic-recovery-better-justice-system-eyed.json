@@ -1,0 +1,27 @@
+{
+  "id": "person-economic-recovery-better-justice-system-eyed",
+  "name": "Economic recovery, better justice system eyed",
+  "position": "",
+  "agency": "Unknown",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://www.philstar.com/headlines/2026/12/21/2578167/economic-recovery-better-justice-system-eyed",
+      "date": "2026-12-20"
+    }
+  ],
+  "last_updated": "2026-12-20"
+}
