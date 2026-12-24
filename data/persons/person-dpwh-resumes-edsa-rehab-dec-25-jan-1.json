@@ -1,0 +1,27 @@
+{
+  "id": "person-dpwh-resumes-edsa-rehab-dec-25-jan-1",
+  "name": "DPWH resumes Edsa rehab Dec 25 – Jan 1",
+  "position": "",
+  "agency": "DPWH",
+  "region": "Unknown",
+  "status": "pending",
+  "admin_track": {
+    "stage": "none",
+    "status": "none",
+    "case_ids": []
+  },
+  "criminal_track": {
+    "stage": "investigation",
+    "status": "pending",
+    "case_ids": []
+  },
+  "projects": [],
+  "sources": [
+    {
+      "type": "news",
+      "url": "https://newsinfo.inquirer.net/2362973/dpwh-resumes-edsa-rehab-dec-25-jan-1",
+      "date": "2026-12-24"
+    }
+  ],
+  "last_updated": "2026-12-24"
+}
